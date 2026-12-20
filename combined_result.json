@@ -1,0 +1,87 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Aisha Sharma",
+    "marks": [
+      92,
+      88,
+      95
+    ],
+    "total": 275,
+    "average": 91.67,
+    "grade": "A",
+    "supplementary": {
+      "email": "aisha.sharma@example.edu",
+      "attendance": 96,
+      "project_score": 90
+    }
+  },
+  {
+    "student_id": "S002",
+    "name": "Rahul Verma",
+    "marks": [
+      78,
+      85,
+      81
+    ],
+    "total": 244,
+    "average": 81.33,
+    "grade": "B",
+    "supplementary": {
+      "email": "rahul.verma@example.edu",
+      "attendance": 89,
+      "project_score": 84
+    }
+  },
+  {
+    "student_id": "S003",
+    "name": "Meera Nair",
+    "marks": [
+      96,
+      93,
+      90
+    ],
+    "total": 279,
+    "average": 93.0,
+    "grade": "A",
+    "supplementary": {
+      "email": "meera.nair@example.edu",
+      "attendance": 98,
+      "project_score": 94
+    }
+  },
+  {
+    "student_id": "S004",
+    "name": "Arjun Reddy",
+    "marks": [
+      65,
+      72,
+      70
+    ],
+    "total": 207,
+    "average": 69.0,
+    "grade": "D",
+    "supplementary": {
+      "email": "arjun.reddy@example.edu",
+      "attendance": 81,
+      "project_score": 75
+    }
+  },
+  {
+    "student_id": "S005",
+    "name": "Priya Patel",
+    "marks": [
+      88,
+      91,
+      86
+    ],
+    "total": 265,
+    "average": 88.33,
+    "grade": "B",
+    "supplementary": {
+      "email": "priya.patel@example.edu",
+      "attendance": 94,
+      "project_score": 89
+    }
+  }
+]
