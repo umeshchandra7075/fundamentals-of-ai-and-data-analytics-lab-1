@@ -1,0 +1,27 @@
+{
+  "S001": {
+    "email": "aisha.sharma@example.edu",
+    "attendance": 96,
+    "project_score": 90
+  },
+  "S002": {
+    "email": "rahul.verma@example.edu",
+    "attendance": 89,
+    "project_score": 84
+  },
+  "S003": {
+    "email": "meera.nair@example.edu",
+    "attendance": 98,
+    "project_score": 94
+  },
+  "S004": {
+    "email": "arjun.reddy@example.edu",
+    "attendance": 81,
+    "project_score": 75
+  },
+  "S005": {
+    "email": "priya.patel@example.edu",
+    "attendance": 94,
+    "project_score": 89
+  }
+}
